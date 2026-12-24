@@ -256,7 +256,7 @@ h1 {
 .sidebar {
   background: var(--blue);
   color: var(--sidebar-ink);
-  padding: 28px 25px 30px 23px;
+  padding: 0 25px 30px 23px;
 }
 
 .sidebar-section {
@@ -272,9 +272,9 @@ h1 {
 }
 
 .profile-photo-frame {
-  width: 100%;
+  width: 33.333%;
   aspect-ratio: 6 / 4;
-  margin-bottom: 18px;
+  margin: 18px auto;
   overflow: hidden;
   border: 1px solid rgb(255 255 255 / 30%);
   background: rgb(255 255 255 / 8%);
