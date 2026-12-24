@@ -75,6 +75,9 @@ function Resume() {
               <li>Designed an Excel-based IT asset management system to track equipment across warehouses, server rooms, and store locations, reducing asset loss and improving inventory control.</li>
               <li>Nominated as Team Leader for a new branch, serving in an acting leadership role for 4 months and training 20+ IT Support staff from branches nationwide.</li>
               <li>Collaborated with the IT Infrastructure team to deploy network systems, security cameras, and servers for newly opened branches.</li>
+              <li>Administered Active Directory user accounts, groups, and access permissions.</li>
+              <li>Managed QNAP NAS storage, shared folders, and data backups.</li>
+              <li>Deployed and monitored Trellix endpoint security to protect company devices.</li>
 
             </ul>
           </div>
