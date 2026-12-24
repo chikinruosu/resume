@@ -20,11 +20,11 @@ body {
 }
 
 .resume {
-  width: 762px;
+  width: min(762px, 100%);
   min-height: 1008px;
   margin: 24px auto;
   display: grid;
-  grid-template-columns: 500px 262px;
+  grid-template-columns: minmax(0, 500fr) minmax(0, 262fr);
   background: #fff;
   box-shadow: 0 3px 18px rgb(0 0 0 / 12%);
 }
@@ -385,7 +385,7 @@ h1 {
   line-height: 1.25;
 }
 
-@media (max-width: 800px) {
+@media screen and (max-width: 800px) {
   body {
     background: #fff;
   }
@@ -394,6 +394,26 @@ h1 {
     margin: 0 auto;
     box-shadow: none;
   }
+}
+
+@media screen and (max-width: 700px) {
+  .resume { grid-template-columns: minmax(0, 1fr); width: 100%; min-height: 0; }
+  .main { padding: 24px 20px; }
+  .sidebar { padding: 24px 20px 32px; }
+  .profile-photo-frame { width: 160px; margin: 0 auto 24px; }
+  .contact { font-size: 14px; gap: 8px 16px; }
+  .contact-item { white-space: normal; overflow-wrap: anywhere; }
+  .icon { width: 14px; height: 14px; }
+  .summary, .job ul { max-width: none; font-size: 15px; line-height: 1.5; }
+  .job-date, .job-location, .strength-detail, .interest-copy,
+  .training .issuer, .education .period-row { font-size: 13px; line-height: 1.4; }
+  .sidebar-item, .education .school { font-size: 14px; }
+}
+
+@media screen and (max-width: 480px) {
+  h1 { font-size: 27px; }
+  .job-head, .education .period-row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .job-meta, .job-date, .job-location { text-align: left; white-space: normal; }
 }
 
 @media print {

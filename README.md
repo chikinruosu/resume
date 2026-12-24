@@ -1,6 +1,6 @@
 # Abigail Hall Resume
 
-Open [index.html](index.html) in a browser to view the resume.
+Built with React (no build step). Open [index.html](index.html) in a browser; content lives in [app.js](app.js).
 
 Live page: https://chikinruosu.github.io/resume/
 
